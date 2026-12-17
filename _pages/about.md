@@ -25,6 +25,7 @@ My current interests include LLM Alignment, Safety Pre-training, Safety Fine-tun
 # 🎉 News
 {: #news}
 
+- *2026.12*: &nbsp; One paper was accepted to ICLR 2027.
 - *2026.08*: &nbsp; One paper was accepted to EMNLP 2026.
 - *2026.04*: &nbsp; One paper was accepted to ACL 2026.
 - *2025.11*: &nbsp; One paper was accepted to IEEE TIFS.
